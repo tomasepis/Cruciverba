@@ -462,7 +462,7 @@ function home(){
   MODES.forEach(m=>{
     const st=status(m,KEY),b=document.createElement("button");
     b.className="card "+st;
-    b.innerHTML='<span class="ic">'+(m==="inf"?"-are":NAMES[m])+'</span><span class="tx"><b>'+mlabel(m)+'</b><small>'+(m==="inf"?"100 common verbs":"Subject: "+WHO[m])+'</small></span><span class="stt">'+({done:"✓ Done",prog:"Continue",new:"Play"})[st]+'</span>';
+    b.innerHTML='<span class="ic">'+(m==="inf"?"-are":NAMES[m])+'</span><span class="tx"><b>'+mlabel(m)+'</b><small>'+(m==="inf"?"100 most common verbs":"Subject: "+WHO[m])+'</small></span><span class="stt">'+({done:"✓ Done",prog:"Continue",new:"Play"})[st]+'</span>';
     b.onclick=()=>openPuzzle(m);c.append(b);
     if(first===null&&st!=="done")first=m;
   });
